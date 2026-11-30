@@ -1,10 +1,29 @@
 {
- "generated": "2026-11-28 05:17",
+ "generated": "2026-11-30 12:53",
  "sources": {
+  "국토부 실거래가": {
+   "ok": true,
+   "latest": "202610",
+   "months": 4
+  },
+  "한국은행 ECOS": {
+   "ok": true,
+   "latest_idx": "2026-09",
+   "latest_m2": "2026-09"
+  },
+  "단지별 미분양(지자체)": {
+   "ok": true,
+   "regions": 10,
+   "of": 12,
+   "failed": [
+    "부산",
+    "경북"
+   ]
+  },
   "모집공고문": {
    "ok": true,
    "read_now": 0,
-   "miss_now": 0,
+   "miss_now": 30,
    "done": 366,
    "rows": 401,
    "bal": 280,
@@ -14,28 +33,12 @@
    "ok": true,
    "rows": 401,
    "fails": 0,
-   "fetched": 37,
+   "fetched": 46,
    "geo": {
     "vworld": 0,
     "bjd": 375,
     "none": 26
    }
-  },
-  "국토부 실거래가": {
-   "ok": true,
-   "latest": "202610",
-   "months": 4
-  },
-  "한국은행 ECOS": {
-   "ok": true,
-   "latest_idx": "2026-08",
-   "latest_m2": "2026-09"
-  },
-  "단지별 미분양(지자체)": {
-   "ok": true,
-   "regions": 12,
-   "of": 12,
-   "failed": []
   },
   "착공 · 인허가": {
    "ok": true,
@@ -46,17 +49,19 @@
    "units": 228
   },
   "입주 · 수요": {
-   "ok": true,
+   "ok": false,
    "kapt": "2026.11.27",
    "plan_basis": "2026년 6월 말",
    "pop": "2026-10",
-   "notices": 768
+   "notices": 768,
+   "error": "이번 수집이 끝까지 진행되지 못함(원출처 응답 지연 등) · 직전 값 표시"
   },
   "통계누리": {
-   "ok": true,
+   "ok": false,
    "latest": "2026-09",
    "regions": 249,
-   "long": 61
+   "long": 61,
+   "error": "이번 수집이 끝까지 진행되지 못함(원출처 응답 지연 등) · 직전 값 표시"
   }
  }
 }
