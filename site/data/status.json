@@ -1,6 +1,26 @@
 {
- "generated": "2026-11-30 12:53",
+ "generated": "2026-12-01 00:15",
  "sources": {
+  "모집공고문": {
+   "ok": true,
+   "read_now": 0,
+   "miss_now": 0,
+   "done": 326,
+   "rows": 357,
+   "bal": 251,
+   "mid": 267
+  },
+  "청약홈": {
+   "ok": true,
+   "rows": 357,
+   "fails": 0,
+   "fetched": 44,
+   "geo": {
+    "vworld": 0,
+    "bjd": 334,
+    "none": 23
+   }
+  },
   "국토부 실거래가": {
    "ok": true,
    "latest": "202610",
@@ -19,26 +39,6 @@
     "부산",
     "경북"
    ]
-  },
-  "모집공고문": {
-   "ok": true,
-   "read_now": 0,
-   "miss_now": 30,
-   "done": 366,
-   "rows": 401,
-   "bal": 280,
-   "mid": 295
-  },
-  "청약홈": {
-   "ok": true,
-   "rows": 401,
-   "fails": 0,
-   "fetched": 46,
-   "geo": {
-    "vworld": 0,
-    "bjd": 375,
-    "none": 26
-   }
   },
   "착공 · 인허가": {
    "ok": true,
