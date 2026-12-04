@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-04 06:35",
+ "generated": "2026-12-04 20:05",
  "items": [
   {
    "code": "seoul",
@@ -36,8 +36,8 @@
    "key": "2026년 10월 미분양주택 현황|https://www.busan.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=1765340&fileTy=ATTACH&fileNo=1",
    "fetched": "2026-12-03",
    "checked": "2026-12-04",
-   "ok": false,
-   "error": "",
+   "ok": true,
+   "error": null,
    "note": null
   },
   {

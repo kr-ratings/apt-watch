@@ -1,26 +1,6 @@
 {
- "generated": "2026-12-04 14:08",
+ "generated": "2026-12-04 20:06",
  "sources": {
-  "모집공고문": {
-   "ok": true,
-   "read_now": 1,
-   "miss_now": 0,
-   "done": 330,
-   "rows": 361,
-   "bal": 254,
-   "mid": 270
-  },
-  "청약홈": {
-   "ok": true,
-   "rows": 361,
-   "fails": 0,
-   "fetched": 38,
-   "geo": {
-    "vworld": 0,
-    "bjd": 338,
-    "none": 23
-   }
-  },
   "국토부 실거래가": {
    "ok": true,
    "latest": "202611",
@@ -33,10 +13,9 @@
   },
   "단지별 미분양(지자체)": {
    "ok": true,
-   "regions": 10,
+   "regions": 11,
    "of": 12,
    "failed": [
-    "부산",
     "경북"
    ]
   },
@@ -53,13 +32,33 @@
    "kapt": "2026.12.04",
    "plan_basis": "2026년 6월 말",
    "pop": "2026-11",
-   "notices": 742
+   "notices": 745
   },
   "통계누리": {
    "ok": true,
    "latest": "2026-10",
    "regions": 249,
    "long": 61
+  },
+  "모집공고문": {
+   "ok": true,
+   "read_now": 0,
+   "miss_now": 2,
+   "done": 330,
+   "rows": 363,
+   "bal": 254,
+   "mid": 270
+  },
+  "청약홈": {
+   "ok": true,
+   "rows": 363,
+   "fails": 0,
+   "fetched": 40,
+   "geo": {
+    "vworld": 0,
+    "bjd": 340,
+    "none": 23
+   }
   }
  }
 }
