@@ -581,6 +581,23 @@ footer .ct{white-space:nowrap}
 /* MK:END */
 </style>
 <link rel="stylesheet" href="/npf.css">
+<style id="npf-site">
+/* 아파트 사이트 다듬기 — 공통 npf.css 다음에 적용 */
+.kpi .num small{font-size:1rem;font-weight:700;color:var(--n-th)}
+.st{border:0;border-radius:999px;padding:3px 10px;background:color-mix(in srgb,currentColor 12%,transparent)}
+#mk .hk .st{background:none}
+#mk .seg{border:1.5px solid var(--n-ctl);border-radius:999px;padding:3px;gap:2px;background:var(--n-ctl-bg)}
+#mk .seg button{border-radius:999px;color:var(--n-pill);font-weight:600}
+#mk .seg button + button{border-left:0}
+#mk .seg button[aria-pressed="true"]{background:var(--ac);color:#fff}
+#mk .hrange select{border:1.5px solid var(--n-ctl);border-radius:999px;padding:4px 8px}
+.kd{border:0;border-radius:999px;padding:1px 7px;background:var(--n-info);color:var(--n-th)}
+#mk .pv{border-radius:999px;padding:1px 7px}
+#mk .hk .gr{border-radius:999px;padding:2px 8px}
+.spark-tip{font-family:var(--f-sans);font-weight:700;border-radius:8px;padding:6px 9px}
+.how,.hint{line-height:1.6}
+</style>
+<script src="/npf.js" defer></script>
 </head>
 <body>
 <!--npf-bar--><div class="npf-bar"><div class="npf-in" style="max-width:1680px"><a class="npf-logo" href="https://namepf.com/"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect width="12" height="12" rx="3.5" style="fill:var(--n-l1,#14306E)"/><rect x="14" width="12" height="12" rx="3.5" fill="#2F6FED"/><rect y="14" width="12" height="12" rx="3.5" fill="#2F6FED"/><rect x="14" y="14" width="12" height="12" rx="3.5" fill="#8DB2F6"/></svg><span>namepf</span></a><nav class="npf-nav" aria-label="namepf 대시보드"><a href="https://namepf.com/">홈</a><a href="https://abs.namepf.com/">유동화 · 금리</a><a href="https://cons.namepf.com/">시공사 · 신용등급</a><a href="https://apt.namepf.com/" aria-current="page">아파트 수급</a><a href="https://dc.namepf.com/">데이터센터</a></nav></div></div><!--/npf-bar-->
@@ -588,7 +605,7 @@ footer .ct{white-space:nowrap}
   <header>
     <div>
       <h1>아파트 수급 · 분양시장 현황 대시보드</h1>
-      <p class="sub">시·도 · 시·군·구별 아파트 입주 · 수요 추이와 착공 · 인허가, 청약홈 분양 단지(최근 1년) 공급금액 · 청약 경쟁률, 미분양 · 준공 후 미분양 · <span style="white-space:nowrap">평일 오전(08:00) 자동 갱신</span> · <span style="white-space:nowrap">청약은 오후(14:00) · 저녁(21:30)에도 갱신</span></p>
+      <p class="sub">시·도 · 시·군·구별 아파트 입주 · 수요 추이와 착공 · 인허가, 청약홈 분양 단지(최근 1년) 공급금액 · 청약 경쟁률, 미분양 · 준공 후 미분양</p>
     </div>
     <div class="hright">
       <div class="sisters">
@@ -597,6 +614,7 @@ footer .ct{white-space:nowrap}
         <a class="sister" href="https://dc.namepf.com/" target="_blank" rel="noopener"><span class="sl">관련 대시보드:</span> → 데이터센터 개발 현황</a>
       </div>
       <div class="updated" id="updated">데이터 불러오는 중…</div>
+      <div class="cad">평일 오전(08:00) 자동 갱신 · 청약은 오후(14:00) · 저녁(21:30)에도 갱신</div>
     </div>
   </header>
 
@@ -880,8 +898,10 @@ footer .ct{white-space:nowrap}
   </details>
 
   <footer>
+    <details class="fnote"><summary>자료 출처 · 이용 안내</summary>
     <p>출처: 한국부동산원 청약홈(APT 분양정보 · 청약 접수 경쟁률 · 입주(예정)정보), 국토교통부 국토교통 통계누리(미분양주택현황보고 · 주택건설 준공실적), 행정안전부 주민등록 인구통계, 각 시 · 도 미분양 주택 현황(업체별). 이 화면은 공개된 자료를 모아 정리한 개인 참고용 자료이며, 정리 과정에서 누락 · 오기가 생길 수 있고 원문과 다를 수 있습니다.</p>
     <p>이 화면의 어떤 내용도 투자 권유나 여신 · 의사결정의 근거가 아니며, 이를 이용해 생긴 결과에 대해 작성자는 책임지지 않습니다. 정확한 내용은 청약홈 입주자모집공고와 국토교통부 원문 통계에서 확인하시기 바랍니다.</p>
+    </details>
     <p>함께 운영하는 대시보드: <a href="https://cons.namepf.com/" target="_blank" rel="noopener">시공사 시공능력평가 · 신용등급 현황</a> · <a href="https://abs.namepf.com/" target="_blank" rel="noopener">유동화시장 등급 · 금리 현황</a> · <a href="https://dc.namepf.com/" target="_blank" rel="noopener">데이터센터 개발 현황</a></p>
     <p class="contact">기획 · 운영: 한국투자증권 PF그룹 부동산금융1부 최이름 차장 <a class="sister" href="https://namepf.com/" target="_blank" rel="noopener" style="display:inline-block;margin:0 4px;text-decoration:none;white-space:nowrap"><span class="sl">바로가기:</span> → 주요 딜 수행 실적</a> <span class="ct">(<a href="mailto:name@koreainvestment.com">name@koreainvestment.com</a>, <a href="tel:02-3276-6012">02-3276-6012</a>)</span></p>
   </footer>
