@@ -586,7 +586,7 @@ footer .ct{white-space:nowrap}
 #mk .hfoot{font-size:.76rem;color:var(--muted);line-height:1.7;margin:0;padding:0 16px 14px;word-break:keep-all}
 /* MK:END */
 </style>
-<link rel="stylesheet" href="/npf.css?v=20261205c">
+<link rel="stylesheet" href="/npf.css?v=20261206">
 <style id="npf-site">
 /* 아파트 사이트 다듬기 — 공통 npf.css 다음에 적용 */
 .kpi .num small{font-size:1rem;font-weight:700;color:var(--n-th)}
@@ -602,6 +602,11 @@ footer .ct{white-space:nowrap}
 #mk .hk .gr{border-radius:999px;padding:2px 8px}
 .spark-tip{font-family:var(--f-sans);font-weight:700;border-radius:8px;padding:6px 9px}
 .how,.hint{line-height:1.6}
+
+td.nm small .nw{white-space:nowrap}
+@media (max-width:560px){#mk .rt-bar #rt-seg{border-radius:16px;padding:4px;gap:4px}#mk .rt-bar #rt-seg button{border:0!important;border-radius:11px;padding:7px 0}}
+@media (min-width:1180px){.smap-side{position:sticky;top:84px;align-self:start}}
+@media (max-width:400px){.hrange{flex-wrap:wrap;row-gap:6px}#mk .hctl .seg{flex-wrap:wrap;border-radius:16px}}
 </style>
 <script src="/npf.js" defer></script>
 <script src="/npf-app.js?v=2" defer></script>
@@ -1043,7 +1048,7 @@ function renderSub(){
     return `<tr class="row" data-pb="${r.pb}" tabindex="0" aria-expanded="${open}">
       <td class="num">${r.notice}</td>
       <td class="rg">${esc(r.sido)}<small>${esc(r.sgg||"")}</small></td>
-      <td class="nm"><span class="chev">›</span> ${esc(r.name)}${r.kind==="국민"?'<span class="kd pub">공공</span>':""}${r.sale!=="분양주택"?`<span class="kd">${esc(r.sale)}</span>`:""}<small>청약 ${esc(r.period)}${r.movein?` · 입주 ${esc(r.movein)}`:""}</small></td>
+      <td class="nm"><span class="chev">›</span> ${esc(r.name)}${r.kind==="국민"?'<span class="kd pub">공공</span>':""}${r.sale!=="분양주택"?`<span class="kd">${esc(r.sale)}</span>`:""}<small>청약 ${String(r.period||"").split(" ~ ").map(d=>`<span class="nw">${esc(d)}</span>`).join(" ~ ")}${r.movein?` · 입주 <span class="nw">${esc(r.movein)}</span>`:""}</small></td>
       <td class="bd">${esc(shortCo(r.builder))}</td>
       <td class="num">${fmt(r.sup)}<small class="dim"> (${fmt(r.units)})</small></td>
       <td class="num">${eok(r.p84)}</td>
