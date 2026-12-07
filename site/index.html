@@ -586,7 +586,7 @@ footer .ct{white-space:nowrap}
 #mk .hfoot{font-size:.76rem;color:var(--muted);line-height:1.7;margin:0;padding:0 16px 14px;word-break:keep-all}
 /* MK:END */
 </style>
-<link rel="stylesheet" href="/npf.css?v=20261206b">
+<link rel="stylesheet" href="/npf.css?v=20261207a">
 <style id="npf-site">
 /* 아파트 사이트 다듬기 — 공통 npf.css 다음에 적용 */
 .kpi .num small{font-size:1rem;font-weight:700;color:var(--n-th)}
@@ -614,6 +614,11 @@ td.nm small .nw{white-space:nowrap}
 .legend span{gap:4px}
 .legend i{width:8px;height:8px;border-radius:50%}
 .legend b{color:var(--n-name);font-weight:600}
+/* 표 안 청약결과 — 마감 · 접수 종료는 파란 계열(진할수록 1순위), 미달은 중립 회색(개별 단지에 붉은 계열 안 씀), 접수 전은 테두리만 */
+:root{--t1:#1B3A8C;--t2:#2F6FED;--t3:#64748B}
+.st.s1{color:var(--t1)} .st.s2{color:var(--t2)} .st.s3{color:#4A6DB5}
+.st.s4{color:#4E5968;background:#EEF0F3}
+.st.s0{color:var(--muted);background:transparent;box-shadow:inset 0 0 0 1px var(--n-ctl)}
 </style>
 <script src="/npf.js" defer></script>
 <script src="/npf-app.js?v=3" defer></script>
@@ -647,7 +652,7 @@ td.nm small .nw{white-space:nowrap}
 
   <section aria-labelledby="h-sup">
     <div class="sec-head">
-      <h2 id="h-sup">아파트 입주(공급) · 수요 추이</h2>
+      <h2 id="h-sup">아파트 입주(공급)와 수요 추이</h2>
       <span class="note" id="sup-note"></span>
     </div>
     <div class="sup-grid">
@@ -683,11 +688,12 @@ td.nm small .nw{white-space:nowrap}
       <p class="pipe-foot" id="pipe-foot"></p>
     </aside>
     </div>
+    <p class="sec-foot" id="sup-foot"></p>
   </section>
 
   <section aria-labelledby="h-sub">
     <div class="sec-head">
-      <h2 id="h-sub">최근 분양 단지 · 청약 결과</h2>
+      <h2 id="h-sub">최근 분양 단지와 청약 결과</h2>
       <div class="status" id="status"></div>
     </div>
     <div class="sec-head">
@@ -741,8 +747,7 @@ td.nm small .nw{white-space:nowrap}
 
   <section aria-labelledby="h-smap">
     <div class="sec-head">
-      <h2 id="h-smap">청약 지도 · 시·군·구별</h2>
-      <span class="note">분양 단지는 위 표의 기간 · 구분 · 지역 · 청약결과 · 검색 조건을 그대로 따르고, 지역 색칠은 최근 공표 월 기준입니다</span>
+      <h2 id="h-smap">청약 지도 <small>시·군·구별</small></h2>
     </div>
     <div class="smap-card">
       <div class="smap-main">
@@ -771,6 +776,7 @@ td.nm small .nw{white-space:nowrap}
       </div>
       <aside class="smap-side" id="smap-side" aria-live="polite"></aside>
     </div>
+    <p class="sec-foot">분양 단지는 위 표의 기간 · 구분 · 지역 · 청약결과 · 검색 조건을 그대로 따르고, 지역 색칠은 최근 공표 월 기준입니다</p>
   </section>
 
   <section aria-labelledby="h-un">
@@ -811,7 +817,7 @@ td.nm small .nw{white-space:nowrap}
 
   <section aria-labelledby="h-units">
     <div class="sec-head">
-      <h2 id="h-units">아파트 단지별 미분양 · 분양률 자료(지자체 공개 자료 한정)</h2>
+      <h2 id="h-units">아파트 단지별 미분양·분양률 자료 <small>지자체 공개 자료 한정</small></h2>
       <div class="u-head-r"><span class="note" id="units-note"></span>
       <button type="button" class="dl" id="dl-units" title="아래 시 · 도 원문 파일을 한 번에 zip으로 받습니다"><svg viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M8 2v8M4.5 6.5 8 10l3.5-3.5M2.5 13.5h11"/></svg>모두 받기(zip)</button></div>
     </div>
@@ -830,7 +836,7 @@ td.nm small .nw{white-space:nowrap}
       <span class="note">국토교통부 아파트 매매 실거래가 · 공급 3.3㎡당(환산) · 매월 갱신</span>
     </div>
     <details class="cfold" id="rt-fold">
-      <summary><span class="cf-t">아파트 실거래가 · 변동률 지도</span><span class="cf-v" id="rt-sum"></span><span class="cf-more"><span class="o">펼쳐 보기</span><span class="c">접기</span> <i aria-hidden="true">▾</i></span></summary>
+      <summary><span class="cf-t">아파트 실거래가와 변동률 지도</span><span class="cf-v" id="rt-sum"></span><span class="cf-more"><span class="o">펼쳐 보기</span><span class="c">접기</span> <i aria-hidden="true">▾</i></span></summary>
       <div class="rt">
         <p class="rt-demo" id="rt-demo" hidden>지금 지도 숫자는 화면 확인용 무작위 예시값입니다(실제 시세 아님). 국토부 실거래가 API 사용 신청이 끝나면 실제 실거래 자료로 바꿉니다.</p>
         <div class="rt-bar">
@@ -861,7 +867,7 @@ td.nm small .nw{white-space:nowrap}
 
   <section aria-labelledby="h-hm">
     <div class="sec-head">
-      <h2 id="h-hm">아파트 시가총액 · 통화량</h2>
+      <h2 id="h-hm">아파트 시가총액과 통화량</h2>
       <span class="note">아파트 시가총액(추정) · M2(광의통화) · 월별</span>
     </div>
     <details class="cfold" id="hm-fold">
@@ -917,7 +923,7 @@ td.nm small .nw{white-space:nowrap}
   </details>
 
   <footer>
-    <details class="fnote"><summary>자료 출처 · 이용 안내</summary>
+    <details class="fnote"><summary>자료 출처와 이용 안내</summary>
     <p>출처: 한국부동산원 청약홈(APT 분양정보 · 청약 접수 경쟁률 · 입주(예정)정보), 국토교통부 국토교통 통계누리(미분양주택현황보고 · 주택건설 준공실적), 행정안전부 주민등록 인구통계, 각 시 · 도 미분양 주택 현황(업체별). 이 화면은 공개된 자료를 모아 정리한 개인 참고용 자료이며, 정리 과정에서 누락 · 오기가 생길 수 있고 원문과 다를 수 있습니다.</p>
     <p>이 화면의 어떤 내용도 투자 권유나 여신 · 의사결정의 근거가 아니며, 이를 이용해 생긴 결과에 대해 작성자는 책임지지 않습니다. 정확한 내용은 청약홈 입주자모집공고와 국토교통부 원문 통계에서 확인하시기 바랍니다.</p>
     </details>
@@ -1579,7 +1585,7 @@ function renderPipe(){
 }
 function supNote(){
   if(!SUP) return; const K=SUP.kapt||{}, A=SUP.plan_ah||{}, pop=(sp.sg?(SUP.sgg_meta||{}).pop_latest:SUP.pop_latest)||SUP.pop_latest||"";
-  $("#sup-note").textContent=`단지 목록 기준 · 실적 K-apt 사용승인(~${(SUP.actual_through||"").replace("-",".")}, ${K.basis||""} 자료) · 예정 부동산원 · R114(${SUP.plan.basis} 기준, 임대 제외)${A.from?` + 청약홈 분양 공고(${A.from.replace("-",".")}~)`:""} · 인구 행정안전부(${pop.replace("-",".")})`;
+  $("#sup-note").textContent="단지 목록 기준"; $("#sup-foot").textContent=`실적 K-apt 사용승인(~${(SUP.actual_through||"").replace("-",".")}, ${K.basis||""} 자료) · 예정 부동산원 · R114(${SUP.plan.basis} 기준, 임대 제외)${A.from?` + 청약홈 분양 공고(${A.from.replace("-",".")}~)`:""} · 인구 행정안전부(${pop.replace("-",".")})`;
 }
 function initSup(){
   if(!SUP){ renderSup(); return; }
