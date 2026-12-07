@@ -1,35 +1,14 @@
 {
- "generated": "2026-12-05 04:53",
+ "generated": "2026-12-07 12:30",
  "sources": {
-  "모집공고문": {
-   "ok": true,
-   "read_now": 0,
-   "miss_now": 0,
-   "done": 330,
-   "rows": 363,
-   "bal": 254,
-   "mid": 270
-  },
-  "청약홈": {
-   "ok": true,
-   "rows": 363,
-   "fails": 0,
-   "fetched": 36,
-   "geo": {
-    "vworld": 0,
-    "bjd": 340,
-    "none": 23
-   }
-  },
   "국토부 실거래가": {
    "ok": true,
    "latest": "202611",
    "months": 4
   },
   "한국은행 ECOS": {
-   "ok": true,
-   "latest_idx": "2026-09",
-   "latest_m2": "2026-09"
+   "ok": false,
+   "error": "접속 실패 · 저장된 값으로 계산"
   },
   "단지별 미분양(지자체)": {
    "ok": true,
@@ -59,6 +38,26 @@
    "latest": "2026-10",
    "regions": 249,
    "long": 61
+  },
+  "모집공고문": {
+   "ok": true,
+   "read_now": 0,
+   "miss_now": 26,
+   "done": 330,
+   "rows": 363,
+   "bal": 254,
+   "mid": 270
+  },
+  "청약홈": {
+   "ok": true,
+   "rows": 363,
+   "fails": 0,
+   "fetched": 46,
+   "geo": {
+    "vworld": 0,
+    "bjd": 340,
+    "none": 23
+   }
   }
  }
 }
