@@ -586,7 +586,7 @@ footer .ct{white-space:nowrap}
 #mk .hfoot{font-size:.76rem;color:var(--muted);line-height:1.7;margin:0;padding:0 16px 14px;word-break:keep-all}
 /* MK:END */
 </style>
-<link rel="stylesheet" href="/npf.css?v=20261207mc">
+<link rel="stylesheet" href="/npf.css?v=20261207mc2">
 <style id="npf-site">
 /* 아파트 사이트 다듬기 — 공통 npf.css 다음에 적용 */
 .kpi .num small{font-size:1rem;font-weight:700;color:var(--n-th)}
@@ -651,9 +651,16 @@ table.mc-u>tbody>tr>td:nth-child(8){grid-area:3/9/4/-1}
 @media (max-width:760px){
   table.mc-u>thead>tr>th[data-k="dm"] button::before{content:"준공 후 "}
 }
+/* 지도 설명 묶음(지도 카드 아래) — 휴대폰에서는 접힘 */
+.smap-notes{margin-top:12px}
+.smap-notes .sec-foot{margin:0 0 6px}
+.smap-notes .how{margin:0 0 6px;font-size:.78rem;line-height:1.65;color:var(--muted);word-break:keep-all}
+.smap-notes .how b{color:var(--fg);font-weight:600}
+.smap-notes .smap-foot{margin:0}
+details.keyfold .key{display:flex}
 </style>
 <script src="/npf.js" defer></script>
-<script src="/npf-app.js?v=4mc" defer></script>
+<script src="/npf-app.js?v=5mc" defer></script>
 </head>
 <body>
 <!--npf-bar--><div class="npf-bar"><div class="npf-in" style="max-width:1680px"><a class="npf-logo" href="https://namepf.com/"><svg width="26" height="26" viewBox="0 0 26 26" aria-hidden="true"><rect width="12" height="12" rx="3.5" style="fill:var(--n-l1,#14306E)"/><rect x="14" width="12" height="12" rx="3.5" fill="#2F6FED"/><rect y="14" width="12" height="12" rx="3.5" fill="#2F6FED"/><rect x="14" y="14" width="12" height="12" rx="3.5" fill="#8DB2F6"/></svg><span>namepf</span></a><nav class="npf-nav" aria-label="namepf 대시보드"><a href="https://namepf.com/">홈</a><a href="https://cons.namepf.com/">시공사 · 신용등급</a><a href="https://abs.namepf.com/">유동화 · 금리</a><a href="https://apt.namepf.com/" aria-current="page">아파트 수급</a><a href="https://dc.namepf.com/">데이터센터</a></nav></div></div><!--/npf-bar-->
@@ -729,7 +736,7 @@ table.mc-u>tbody>tr>td:nth-child(8){grid-area:3/9/4/-1}
       <div class="status" id="status"></div>
     </div>
     <div class="sec-head">
-      <span class="key"><span>공급금액은 모집공고 최고가 기준(발코니 확장 · 옵션 제외)</span><span>평당가 = 공급금액 ÷ 공급면적(3.3㎡)</span><span>발코니 확장 · 중도금 대출은 입주자모집공고문 기준</span><span>1순위 경쟁률 = 1순위 접수건수 ÷ 일반공급 세대</span><span>행을 누르면 주택형별 내용이 펼쳐집니다</span></span>
+      <details class="mfold keyfold" open><summary>표 기준 · 읽는 법</summary><span class="key"><span>공급금액은 모집공고 최고가 기준(발코니 확장 · 옵션 제외)</span><span>평당가 = 공급금액 ÷ 공급면적(3.3㎡)</span><span>발코니 확장 · 중도금 대출은 입주자모집공고문 기준</span><span>1순위 경쟁률 = 1순위 접수건수 ÷ 일반공급 세대</span><span>행을 누르면 주택형별 내용이 펼쳐집니다</span></span></details>
     </div>
     <div class="filters">
       <div class="seg" role="group" aria-label="모집공고 기간" id="seg-per">
@@ -804,11 +811,14 @@ table.mc-u>tbody>tr>td:nth-child(8){grid-area:3/9/4/-1}
         </div>
         <div class="smap-leg" id="smap-leg"></div>
         <div class="map" id="smap"><div class="placeholder">지도 불러오는 중…</div></div>
-        <div class="smap-foot" id="smap-foot"></div>
       </div>
       <aside class="smap-side" id="smap-side" aria-live="polite"></aside>
     </div>
-    <p class="sec-foot">분양 단지는 위 표의 기간 · 구분 · 지역 · 청약결과 · 검색 조건을 그대로 따르고, 지역 색칠은 최근 공표 월 기준입니다</p>
+    <details class="mfold smap-notes" open><summary>지도 색 · 읽는 법 · 출처</summary>
+      <p class="sec-foot">분양 단지는 위 표의 기간 · 구분 · 지역 · 청약결과 · 검색 조건을 그대로 따르고, 지역 색칠은 최근 공표 월 기준입니다</p>
+      <p class="how" id="smap-how" hidden></p>
+      <div class="smap-foot" id="smap-foot"></div>
+    </details>
   </section>
 
   <section aria-labelledby="h-un">
@@ -1370,7 +1380,8 @@ function renderSmapSide(L){
   if(!k){ const top=L.slice().sort((a,b)=>b.sup-a.sup).slice(0,8), sup=L.reduce((a,x)=>a+x.sup,0);
     const how=lay.ch==="p"?`<b>입주 예정 색칠</b>은 향후 2년 입주 예정 세대를 같은 기간 수요와 견준 값입니다. 100%면 수요만큼, 200%면 수요의 두 배가 들어옵니다.`
       :lay.ch?`<b>${CH[lay.ch].nm} 색칠</b>은 ${lay.basis==="dem"?"호수를 그 지역 월수요(주민등록인구 × 0.5% ÷ 12)로 나눈 배수입니다. 같은 500호라도 인구 50만 도시(월수요 약 208세대)는 2.4배, 인구 5만 군(월수요 약 21세대)은 24배입니다. 월수요의 6배 미만(미분양 없음 포함)은 초록, 6배 이상은 황금색입니다.":"호수 그대로입니다. 인구가 많은 시 · 군 · 구일수록 진하게 나와, 지역끼리 비교할 때는 '월수요 대비'가 맞습니다."}`:"";
-    side.innerHTML=`${how?`<p class="how">${how}</p>`:""}<h3>공급이 많은 시 · 군 · 구<small>현재 조건 · 일반공급 기준</small></h3><p class="hint">지도의 지역 · 원이나 아래 목록을 누르면 그 지역 미분양 · 수요 · 입주 예정과 분양 단지가 나옵니다. 합계 ${L.length}개 시 · 군 · 구 · 일반공급 ${fmt(sup)}세대.</p><ul>${top.map(x=>item(esc(smName(x)),`${x.rows.length}개 단지 · 일반공급 ${fmt(x.sup)}세대 · 1순위 ${x.rate==null?"접수 전 · 중":smRate(x.rate)}`,chip(x.k),`data-sk="${esc(x.k)}"`)).join("")||'<li class="hint">조건에 맞는 단지가 없습니다.</li>'}</ul>`;
+    const hw=$("#smap-how"); if(hw){ hw.innerHTML=`${how?how+" ":""}지도의 지역 · 원이나 아래 목록을 누르면 그 지역 미분양 · 수요 · 입주 예정과 분양 단지가 나옵니다.`; hw.hidden=false; }
+    side.innerHTML=`<h3>공급이 많은 시 · 군 · 구<small>현재 조건 · 일반공급 기준</small></h3><p class="hint">합계 ${L.length}개 시 · 군 · 구 · 일반공급 ${fmt(sup)}세대.</p><ul>${top.map(x=>item(esc(smName(x)),`${x.rows.length}개 단지 · 일반공급 ${fmt(x.sup)}세대 · 1순위 ${x.rate==null?"접수 전 · 중":smRate(x.rate)}`,chip(x.k),`data-sk="${esc(x.k)}"`)).join("")||'<li class="hint">조건에 맞는 단지가 없습니다.</li>'}</ul>`;
   } else {
     const v=REG[k]||{}, R=g?g.rows.slice().sort((a,b)=>(b.notice+b.pb).localeCompare(a.notice+a.pb)):[];
     const mo=f=>{ const t=sumG(k,f); return t==null||!v.dem?null:t/(v.dem/12); };
