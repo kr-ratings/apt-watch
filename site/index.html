@@ -102,7 +102,7 @@ h2{font-size:.78rem;font-weight:600;letter-spacing:.08em;color:var(--muted);marg
 .split{display:flex;flex-wrap:wrap;gap:4px 16px;font-size:.78rem;color:var(--muted)}
 .split b{font-family:var(--f-mono);font-weight:500;color:var(--fg);font-variant-numeric:tabular-nums}
 .split .chg{font-size:.74rem}
-.spark{width:100%;height:46px;display:block}
+.spark{width:100%;height:46px;display:block;overflow:visible}
 .sparkbox{position:relative;touch-action:pan-y;cursor:crosshair;outline:none;border-radius:4px}
 .sparkbox:focus-visible{box-shadow:0 0 0 2px var(--accent)}
 .spark-guide,.spark-dot,.spark-tip{position:absolute;pointer-events:none}
@@ -344,7 +344,7 @@ footer .ct{white-space:nowrap}
 .smap-side .trend .tl{display:flex;justify-content:space-between;font-size:.72rem;color:var(--muted);gap:8px;flex-wrap:wrap}
 .smap-side .trend .tl i{display:inline-block;width:12px;height:0;border-top:2px solid var(--spark);vertical-align:middle;margin-right:4px}
 .smap-side .trend .tl i.d{border-top:2px dashed var(--spark2)}
-.smap-side .trend svg{display:block;width:100%;height:52px}
+.smap-side .trend svg{display:block;width:100%;height:52px;overflow:visible}
 .smap-side .trend .ax{display:flex;justify-content:space-between;font-family:var(--f-mono);font-size:.68rem;color:var(--muted)}
 .smap-foot{font-size:.74rem;color:var(--muted);line-height:1.6;word-break:keep-all}
 .smap-foot .src{display:block;margin-top:2px;opacity:.85}
@@ -964,7 +964,12 @@ function spark(vals, W=SW, H=SH, p=SP){
   return `<svg class="spark" viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" aria-hidden="true">
     <polygon points="${p},${H} ${pts} ${lx},${H}" fill="var(--spark-fill)"/>
     <polyline points="${pts}" fill="none" stroke="var(--spark)" stroke-width="1.6" vector-effect="non-scaling-stroke" stroke-linejoin="round"/>
-    <circle cx="${lx}" cy="${ly}" r="2.6" fill="var(--spark)"/></svg>`;
+    ${endDot(lx,ly)}</svg>`;
+}
+/* 마지막 값 점: 가로로 늘어나는 그림 안의 원은 타원이 되므로, 길이 0인 선의 둥근 끝(화면 픽셀 기준 굵기)으로 그린다 */
+function endDot(x,y,c="var(--spark)"){
+  const a=`x1="${(+x).toFixed(1)}" y1="${(+y).toFixed(1)}" x2="${(+x).toFixed(1)}" y2="${(+y).toFixed(1)}" stroke-linecap="round" vector-effect="non-scaling-stroke"`;
+  return `<line ${a} stroke="var(--surface)" stroke-width="9"/><line ${a} stroke="${c}" stroke-width="6"/>`;
 }
 function sparkBox(k, vals, months){
   SER[k]={vals:vals.map(x=>x??0), months};
@@ -1338,7 +1343,7 @@ function smSpark(ts,ds){ const n=ts.length, all=[...ts,...ds].filter(v=>v!=null)
   const line=a=>a.map((v,i)=>v==null?null:[px(i),py(v)]).filter(Boolean), lt=line(ts), ld=line(ds); if(lt.length<2) return "";
   const pth=p=>"M"+p.map(q=>q[0].toFixed(1)+" "+q[1].toFixed(1)).join("L"), e=lt[lt.length-1];
   const area=pth(lt)+`L${lt[lt.length-1][0].toFixed(1)} ${H-5}L${lt[0][0].toFixed(1)} ${H-5}Z`;
-  return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="최근 13개월 미분양 추이"><line x1="4" x2="${W-4}" y1="${H-5}" y2="${H-5}" stroke="var(--line)" stroke-width="1" vector-effect="non-scaling-stroke"/><path d="${area}" fill="var(--spark-fill)"/><path d="${pth(lt)}" fill="none" stroke="var(--spark)" stroke-width="2" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>${ld.length>1?`<path d="${pth(ld)}" fill="none" stroke="var(--spark2)" stroke-width="1.6" stroke-dasharray="4 3" vector-effect="non-scaling-stroke"/>`:""}<circle cx="${e[0].toFixed(1)}" cy="${e[1].toFixed(1)}" r="3" fill="var(--spark)" stroke="var(--surface)" stroke-width="1.5" vector-effect="non-scaling-stroke"/></svg>`; }
+  return `<svg viewBox="0 0 ${W} ${H}" preserveAspectRatio="none" role="img" aria-label="최근 13개월 미분양 추이"><line x1="4" x2="${W-4}" y1="${H-5}" y2="${H-5}" stroke="var(--line)" stroke-width="1" vector-effect="non-scaling-stroke"/><path d="${area}" fill="var(--spark-fill)"/><path d="${pth(lt)}" fill="none" stroke="var(--spark)" stroke-width="2" stroke-linejoin="round" vector-effect="non-scaling-stroke"/>${ld.length>1?`<path d="${pth(ld)}" fill="none" stroke="var(--spark2)" stroke-width="1.6" stroke-dasharray="4 3" vector-effect="non-scaling-stroke"/>`:""}${endDot(e[0],e[1])}</svg>`; }
 function renderSmapSide(L){
   const side=$("#smap-side"); if(!side) return; L=L||smGroups().L;
   const item=(t,sub,right,attr)=>`<li><button type="button" class="it" ${attr}><span class="rw"><b>${t}</b>${right?`<em>${right}</em>`:""}</span><small>${sub}</small></button></li>`;
