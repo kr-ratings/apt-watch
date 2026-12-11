@@ -1,6 +1,26 @@
 {
- "generated": "2026-12-11 20:37",
+ "generated": "2026-12-12 05:45",
  "sources": {
+  "모집공고문": {
+   "ok": true,
+   "read_now": 0,
+   "miss_now": 0,
+   "done": 337,
+   "rows": 371,
+   "bal": 259,
+   "mid": 275
+  },
+  "청약홈": {
+   "ok": true,
+   "rows": 371,
+   "fails": 0,
+   "fetched": 34,
+   "geo": {
+    "vworld": 0,
+    "bjd": 348,
+    "none": 23
+   }
+  },
   "국토부 실거래가": {
    "ok": true,
    "latest": "202611",
@@ -39,26 +59,6 @@
    "latest": "2026-10",
    "regions": 249,
    "long": 61
-  },
-  "모집공고문": {
-   "ok": true,
-   "read_now": 2,
-   "miss_now": 1,
-   "done": 337,
-   "rows": 371,
-   "bal": 259,
-   "mid": 275
-  },
-  "청약홈": {
-   "ok": true,
-   "rows": 371,
-   "fails": 0,
-   "fetched": 40,
-   "geo": {
-    "vworld": 0,
-    "bjd": 348,
-    "none": 23
-   }
   }
  }
 }
