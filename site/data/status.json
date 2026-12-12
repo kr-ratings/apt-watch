@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-12 05:45",
+ "generated": "2026-12-12 13:30",
  "sources": {
   "모집공고문": {
    "ok": true,
@@ -14,7 +14,7 @@
    "ok": true,
    "rows": 371,
    "fails": 0,
-   "fetched": 34,
+   "fetched": 33,
    "geo": {
     "vworld": 0,
     "bjd": 348,
