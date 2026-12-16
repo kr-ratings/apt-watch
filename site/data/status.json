@@ -1,26 +1,6 @@
 {
- "generated": "2026-12-16 14:13",
+ "generated": "2026-12-16 18:53",
  "sources": {
-  "모집공고문": {
-   "ok": true,
-   "read_now": 0,
-   "miss_now": 0,
-   "done": 338,
-   "rows": 372,
-   "bal": 260,
-   "mid": 276
-  },
-  "청약홈": {
-   "ok": true,
-   "rows": 372,
-   "fails": 0,
-   "fetched": 39,
-   "geo": {
-    "vworld": 0,
-    "bjd": 349,
-    "none": 23
-   }
-  },
   "국토부 실거래가": {
    "ok": true,
    "latest": "202611",
@@ -33,7 +13,7 @@
   },
   "단지별 미분양(지자체)": {
    "ok": true,
-   "regions": 11,
+   "regions": 10,
    "of": 12,
    "failed": [
     "경북"
@@ -59,6 +39,26 @@
    "latest": "2026-10",
    "regions": 249,
    "long": 61
+  },
+  "모집공고문": {
+   "ok": true,
+   "read_now": 0,
+   "miss_now": 0,
+   "done": 338,
+   "rows": 372,
+   "bal": 260,
+   "mid": 276
+  },
+  "청약홈": {
+   "ok": true,
+   "rows": 372,
+   "fails": 0,
+   "fetched": 39,
+   "geo": {
+    "vworld": 0,
+    "bjd": 349,
+    "none": 23
+   }
   }
  }
 }
