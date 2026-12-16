@@ -1,10 +1,10 @@
 {
- "generated": "2026-12-17 00:19",
+ "generated": "2026-12-17 05:25",
  "sources": {
   "모집공고문": {
    "ok": true,
    "read_now": 0,
-   "miss_now": 1,
+   "miss_now": 0,
    "done": 338,
    "rows": 372,
    "bal": 260,
@@ -14,7 +14,7 @@
    "ok": true,
    "rows": 372,
    "fails": 0,
-   "fetched": 39,
+   "fetched": 33,
    "geo": {
     "vworld": 0,
     "bjd": 349,
