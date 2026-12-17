@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17 08:16",
+ "generated": "2026-12-17 11:25",
  "items": [
   {
    "code": "seoul",
@@ -36,8 +36,8 @@
    "key": "2026년 10월 미분양주택 현황|https://www.busan.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=1765340&fileTy=ATTACH&fileNo=1",
    "fetched": "2026-12-03",
    "checked": "2026-12-17",
-   "ok": true,
-   "error": null,
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='www.busan.go.kr', port=443): Max retries exceeded with url: /depart/absalesinfo (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.busan.go.kr', port=443) at 0x76ad3a0",
    "note": null
   },
   {
