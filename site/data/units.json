@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17 11:25",
+ "generated": "2026-12-18 08:38",
  "items": [
   {
    "code": "seoul",
@@ -16,7 +16,7 @@
    "orig": "unsold_20261130.xlsx",
    "key": "서울시 민간 미분양 주택 업체별 현황(2026.10.31 기준)|https://land.seoul.go.kr/land/common/downloadFileNm.do?filePath=%2Fmain%2Fhtrend%2F2026%2F&fileName=unsold_20261130.xlsx",
    "fetched": "2026-12-01",
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "ok": true,
    "error": null
   },
@@ -35,9 +35,9 @@
    "orig": "미분양주택 현황(26.10.31.)부산시(통합)_게재용.xlsx",
    "key": "2026년 10월 미분양주택 현황|https://www.busan.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=1765340&fileTy=ATTACH&fileNo=1",
    "fetched": "2026-12-03",
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "ok": false,
-   "error": "HTTPSConnectionPool(host='www.busan.go.kr', port=443): Max retries exceeded with url: /depart/absalesinfo (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.busan.go.kr', port=443) at 0x76ad3a0",
+   "error": "HTTPSConnectionPool(host='www.busan.go.kr', port=443): Max retries exceeded with url: /depart/absalesinfo (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.busan.go.kr', port=443) at 0x745e887",
    "note": null
   },
   {
@@ -55,7 +55,7 @@
    "orig": "2026년 10월말 공동주택 미분양 현황 (홈페이지).xlsx",
    "key": "2026년 10월말 대구 공동주택 미분양 현황|https://www.daegu.go.kr/icms/cmm/fms/FileDown.do?atchFileId=FILE_000000000733131&fileSn=1",
    "fetched": "2026-11-30",
-   "checked": "2026-12-17",
+   "checked": "2026-12-18",
    "ok": false,
    "error": "HTTPSConnectionPool(host='www.daegu.go.kr', port=443): Max retries exceeded with url: /build/index.do?menu_id=00001338&menu_link=/icms/bbs/selectBoardList.do&bbsId=BBS_00153&searchCnd=0&searchWrd=%EA%",
    "note": "대구시 홈페이지가 해외 서버 접속을 자주 막아 아직 받지 못했습니다"
@@ -75,9 +75,10 @@
    "orig": "미분양 주택 현황(2026. 10. 31. 기준， 인천， 게시용).xls",
    "key": "2026년 10월 기준 인천광역시 공동주택 미분양 현황 알림|https://www.incheon.go.kr/comm/getFile?srvcId=BBSTY1&upperNo=3096343&fileTy=ATTACH&fileNo=3",
    "fetched": "2026-12-01",
-   "checked": "2026-12-17",
-   "ok": true,
-   "error": null
+   "checked": "2026-12-18",
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='www.incheon.go.kr', port=443): Max retries exceeded with url: /build/BU050301?srchKey=sj&srchText=%EB%AF%B8%EB%B6%84%EC%96%91%20%ED%98%84%ED%99%A9 (Caused by ConnectTimeoutEr",
+   "note": null
   },
   {
    "code": "daejeon",
@@ -94,9 +95,10 @@
    "orig": "★미분양 업체별현황26.10기준_홈페이지.pdf",
    "key": "2026년 10월말 기준 대전광역시 미분양 주택현황|https://www.daejeon.go.kr/cmm/Download.do?filePath=FileUpload%2FCommonBoard%2Fnormal_0033%2F20261203094854731.pdf&fileName=%E2%98%85%EB%AF%B8%EB%B6%84%EC%96%91+%EC%97%85%EC%B2%B4%EB%B3%84%ED%98%84%ED%99%A926.10%EA%B8%B0%EC%A4%80_%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80.pdf",
    "fetched": "2026-12-04",
-   "checked": "2026-12-17",
-   "ok": true,
-   "error": null
+   "checked": "2026-12-18",
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='www.daejeon.go.kr', port=443): Max retries exceeded with url: /urb/UrbNormalboardList.do?boardId=normal_0033&menuSeq=1246&searchCondition=title&searchKeyword=%EB%AF%B8%EB%B6%",
+   "note": null
   },
   {
    "code": "ulsan",
@@ -113,9 +115,10 @@
    "orig": "미분양 주택 현황 보고(2026년10월31일)-홈페이지.xlsx",
    "key": "울산광역시 미분양 주택 통계자료(2026. 10월)|https://www.ulsan.go.kr/u/enc/media/bbsFileDown.do?bbsId=BBS_0000000000000102&atchFileId=6vwkZxC2phVW5QBFUW7bb7h%2Bf1X%2BfHruBj4JSYICCxc%3D&fileSn=QHy5PbVvoXXAx1%2B3dKbTsQ%3D%3D",
    "fetched": "2026-12-01",
-   "checked": "2026-12-17",
-   "ok": true,
-   "error": null
+   "checked": "2026-12-18",
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='www.ulsan.go.kr', port=443): Max retries exceeded with url: /u/metro/bbs/list.ulsan?bbsId=BBS_0000000000000102&mId=001004013000000000 (Caused by ConnectTimeoutError(<HTTPSCon",
+   "note": null
   },
   {
    "code": "gyeonggi",
@@ -132,9 +135,10 @@
    "orig": "경기도 미분양 주택현황(26년 10월 31일 기준)(최종, 게시).xlsx",
    "key": "경기도미분양아파트현황(2026년 10월 31일기준)|https://www.gg.go.kr/cmmn/download.do?idx=907738",
    "fetched": "2026-11-30",
-   "checked": "2026-12-17",
-   "ok": true,
-   "error": null
+   "checked": "2026-12-18",
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='www.gg.go.kr', port=443): Max retries exceeded with url: /ajax/board/getList.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gg.go.kr', port=443) at 0x745e887742",
+   "note": null
   },
   {
    "code": "gangwon",
