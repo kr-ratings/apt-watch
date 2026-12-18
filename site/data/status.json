@@ -1,6 +1,26 @@
 {
- "generated": "2026-12-18 11:00",
+ "generated": "2026-12-18 19:29",
  "sources": {
+  "모집공고문": {
+   "ok": true,
+   "read_now": 6,
+   "miss_now": 1,
+   "done": 348,
+   "rows": 383,
+   "bal": 267,
+   "mid": 283
+  },
+  "청약홈": {
+   "ok": true,
+   "rows": 383,
+   "fails": 0,
+   "fetched": 45,
+   "geo": {
+    "vworld": 0,
+    "bjd": 360,
+    "none": 23
+   }
+  },
   "국토부 실거래가": {
    "ok": false,
    "error": "공공데이터포털 접속이 안 됨 · 저장된 자료 표시"
@@ -34,26 +54,6 @@
   "착공 · 인허가": {
    "ok": false,
    "error": "HTTPSConnectionPool(host='stat.molit.go.kr', port=443): Max retries exceeded with url: /portal/stat/data.do?formId=5387&styleNum=1&apprYn=Y&startDate=201101&endDate=201512 (Caused by ConnectTimeoutError(<HTTPSConnection(host='stat.molit.go.kr', port=443) at 0x7faab3c15a30>, 'Connection to stat.molit"
-  },
-  "모집공고문": {
-   "ok": true,
-   "read_now": 0,
-   "miss_now": 0,
-   "done": 342,
-   "rows": 376,
-   "bal": 263,
-   "mid": 277
-  },
-  "청약홈": {
-   "ok": true,
-   "rows": 376,
-   "fails": 0,
-   "fetched": 31,
-   "geo": {
-    "vworld": 0,
-    "bjd": 353,
-    "none": 23
-   }
   },
   "시군구 입주": {
    "ok": true,
