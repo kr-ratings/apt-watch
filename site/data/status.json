@@ -1,23 +1,23 @@
 {
- "generated": "2026-12-22 20:26",
+ "generated": "2026-12-23 03:15",
  "sources": {
   "모집공고문": {
    "ok": true,
-   "read_now": 0,
+   "read_now": 1,
    "miss_now": 0,
-   "done": 349,
-   "rows": 384,
+   "done": 350,
+   "rows": 385,
    "bal": 267,
    "mid": 283
   },
   "청약홈": {
    "ok": true,
-   "rows": 384,
+   "rows": 385,
    "fails": 0,
-   "fetched": 42,
+   "fetched": 44,
    "geo": {
     "vworld": 0,
-    "bjd": 361,
+    "bjd": 362,
     "none": 23
    }
   },
