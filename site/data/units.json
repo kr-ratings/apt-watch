@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-23 08:17",
+ "generated": "2026-12-23 11:20",
  "items": [
   {
    "code": "seoul",
@@ -37,7 +37,7 @@
    "fetched": "2026-12-03",
    "checked": "2026-12-23",
    "ok": false,
-   "error": "HTTPSConnectionPool(host='www.busan.go.kr', port=443): Max retries exceeded with url: /depart/absalesinfo (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.busan.go.kr', port=443) at 0x7f2f69c",
+   "error": "HTTPSConnectionPool(host='www.busan.go.kr', port=443): Max retries exceeded with url: /depart/absalesinfo (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.busan.go.kr', port=443) at 0x7f7cc14",
    "note": null
   },
   {
