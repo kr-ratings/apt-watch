@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-28 08:16",
+ "generated": "2026-12-28 11:10",
  "items": [
   {
    "code": "seoul",
@@ -37,7 +37,7 @@
    "fetched": "2026-12-03",
    "checked": "2026-12-28",
    "ok": false,
-   "error": "HTTPSConnectionPool(host='www.busan.go.kr', port=443): Max retries exceeded with url: /depart/absalesinfo (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.busan.go.kr', port=443) at 0x7fe2c0f",
+   "error": "HTTPSConnectionPool(host='www.busan.go.kr', port=443): Max retries exceeded with url: /depart/absalesinfo (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.busan.go.kr', port=443) at 0x7f840b2",
    "note": null
   },
   {
@@ -96,8 +96,8 @@
    "key": "2026년 10월말 기준 대전광역시 미분양 주택현황|https://www.daejeon.go.kr/cmm/Download.do?filePath=FileUpload%2FCommonBoard%2Fnormal_0033%2F20261203094854731.pdf&fileName=%E2%98%85%EB%AF%B8%EB%B6%84%EC%96%91+%EC%97%85%EC%B2%B4%EB%B3%84%ED%98%84%ED%99%A926.10%EA%B8%B0%EC%A4%80_%ED%99%88%ED%8E%98%EC%9D%B4%EC%A7%80.pdf",
    "fetched": "2026-12-04",
    "checked": "2026-12-28",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='www.daejeon.go.kr', port=443): Read timed out. (read timeout=30)",
+   "ok": true,
+   "error": null,
    "note": null
   },
   {
