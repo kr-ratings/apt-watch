@@ -1,11 +1,10 @@
 {
- "generated": "2026-12-30 08:18",
+ "generated": "2026-12-30 11:46",
  "sources": {
   "국토부 실거래가": {
-   "ok": false,
-   "latest": null,
-   "months": 0,
-   "error": "일부 달을 받지 못함 · 받은 달까지 반영"
+   "ok": true,
+   "latest": "202611",
+   "months": 4
   },
   "한국은행 ECOS": {
    "ok": true,
@@ -14,7 +13,7 @@
   },
   "단지별 미분양(지자체)": {
    "ok": true,
-   "regions": 10,
+   "regions": 9,
    "of": 12,
    "failed": [
     "부산",
