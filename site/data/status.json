@@ -1,24 +1,24 @@
 {
- "generated": "2026-12-31 21:11",
+ "generated": "2027-01-01 04:00",
  "sources": {
   "모집공고문": {
    "ok": true,
    "read_now": 0,
-   "miss_now": 0,
-   "done": 355,
-   "rows": 393,
-   "bal": 272,
-   "mid": 287
+   "miss_now": 8,
+   "done": 331,
+   "rows": 360,
+   "bal": 257,
+   "mid": 269
   },
   "청약홈": {
    "ok": true,
-   "rows": 393,
+   "rows": 360,
    "fails": 0,
-   "fetched": 47,
+   "fetched": 39,
    "geo": {
     "vworld": 0,
-    "bjd": 369,
-    "none": 24
+    "bjd": 338,
+    "none": 22
    }
   },
   "국토부 실거래가": {
