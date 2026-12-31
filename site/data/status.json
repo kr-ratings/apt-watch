@@ -1,29 +1,9 @@
 {
- "generated": "2027-01-01 04:00",
+ "generated": "2027-01-01 08:19",
  "sources": {
-  "모집공고문": {
-   "ok": true,
-   "read_now": 0,
-   "miss_now": 8,
-   "done": 331,
-   "rows": 360,
-   "bal": 257,
-   "mid": 269
-  },
-  "청약홈": {
-   "ok": true,
-   "rows": 360,
-   "fails": 0,
-   "fetched": 39,
-   "geo": {
-    "vworld": 0,
-    "bjd": 338,
-    "none": 22
-   }
-  },
   "국토부 실거래가": {
    "ok": true,
-   "latest": "202611",
+   "latest": "202612",
    "months": 4
   },
   "한국은행 ECOS": {
@@ -33,7 +13,7 @@
   },
   "단지별 미분양(지자체)": {
    "ok": true,
-   "regions": 10,
+   "regions": 9,
    "of": 12,
    "failed": [
     "부산",
@@ -50,16 +30,36 @@
   },
   "입주 · 수요": {
    "ok": true,
-   "kapt": "2026.12.25",
+   "kapt": "2027.01.01",
    "plan_basis": "2026년 6월 말",
    "pop": "2026-11",
-   "notices": 772
+   "notices": 751
   },
   "통계누리": {
    "ok": true,
    "latest": "2026-11",
    "regions": 249,
    "long": 61
+  },
+  "모집공고문": {
+   "ok": true,
+   "read_now": 0,
+   "miss_now": 0,
+   "done": 331,
+   "rows": 360,
+   "bal": 257,
+   "mid": 269
+  },
+  "청약홈": {
+   "ok": true,
+   "rows": 360,
+   "fails": 0,
+   "fetched": 34,
+   "geo": {
+    "vworld": 0,
+    "bjd": 338,
+    "none": 22
+   }
   }
  }
 }
