@@ -1,5 +1,5 @@
 {
- "generated": "2027-01-01 08:16",
+ "generated": "2027-01-01 11:45",
  "items": [
   {
    "code": "seoul",
@@ -37,7 +37,7 @@
    "fetched": "2026-12-03",
    "checked": "2027-01-01",
    "ok": false,
-   "error": "HTTPSConnectionPool(host='www.busan.go.kr', port=443): Max retries exceeded with url: /depart/absalesinfo (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.busan.go.kr', port=443) at 0x7f0a889",
+   "error": "HTTPSConnectionPool(host='www.busan.go.kr', port=443): Max retries exceeded with url: /depart/absalesinfo (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.busan.go.kr', port=443) at 0x7f4a63d",
    "note": null
   },
   {
@@ -56,8 +56,8 @@
    "key": "2026년 11월말 대구 공동주택 미분양 현황|https://www.daegu.go.kr/icms/cmm/fms/FileDown.do?atchFileId=FILE_000000000737199&fileSn=1",
    "fetched": "2026-12-31",
    "checked": "2027-01-01",
-   "ok": false,
-   "error": "HTTPSConnectionPool(host='www.daegu.go.kr', port=443): Max retries exceeded with url: /build/index.do?menu_id=00001338&menu_link=/icms/bbs/selectBoardList.do&bbsId=BBS_00153&searchCnd=0&searchWrd=%EA%",
+   "ok": true,
+   "error": null,
    "note": "대구시 홈페이지가 해외 서버 접속을 자주 막아 아직 받지 못했습니다"
   },
   {
@@ -115,8 +115,8 @@
    "key": "울산광역시 미분양 주택 통계자료(2026. 10월)|https://www.ulsan.go.kr/u/enc/media/bbsFileDown.do?bbsId=BBS_0000000000000102&atchFileId=6vwkZxC2phVW5QBFUW7bb7h%2Bf1X%2BfHruBj4JSYICCxc%3D&fileSn=QHy5PbVvoXXAx1%2B3dKbTsQ%3D%3D",
    "fetched": "2026-12-01",
    "checked": "2027-01-01",
-   "ok": true,
-   "error": null,
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='www.ulsan.go.kr', port=443): Read timed out. (read timeout=30)",
    "note": null
   },
   {
@@ -135,8 +135,9 @@
    "key": "경기도미분양아파트현황(2026년 11월 30일기준)|https://www.gg.go.kr/cmmn/download.do?idx=910124",
    "fetched": "2026-12-31",
    "checked": "2027-01-01",
-   "ok": true,
-   "error": null
+   "ok": false,
+   "error": "HTTPSConnectionPool(host='www.gg.go.kr', port=443): Max retries exceeded with url: /ajax/board/getList.do (Caused by ConnectTimeoutError(<HTTPSConnection(host='www.gg.go.kr', port=443) at 0x7f4a63d64c",
+   "note": null
   },
   {
    "code": "gangwon",
